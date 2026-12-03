@@ -25,7 +25,7 @@ Et sted,  som ingen andre har vaeret
 Ebmaj7                            Gm
 Meter under solen, bag ved de blå bjerge
     Bb                                   Dm
-Der bygger vi på ny jord, og starter med freden
+Der bygger vi på ny jord, og starter med freden <textline>
 
 [Interlude]
 Gm Dadd11 Ebmaj7 F
@@ -41,7 +41,7 @@ Gm    Dadd11       Ebmaj7       F
 	                           Gm
 	 når de kun lytter til dem selv?"
 Dadd  11                        Ebmaj7              F
-  "Jeg vil sy vinger i ryggen pa dem, der vil flyv' vaek og starte igen
+  "Jeg vil sy vinger i ryggen pa dem, der vil flyv' vaek og starte igen <textline>
 
 [Bridge]
 Ebmaj7                   F                     Gm
@@ -57,7 +57,7 @@ Et sted,  som ingen andre har vaeret
 Ebmaj7                            Gm
 Meter under solen, bag ved de blå bjerge
     Bb                                   Dm
-Der bygger vi på ny jord, og starter med freden
+Der bygger vi på ny jord, og starter med freden <textline>
 
 [Outro]
 Dm          Ebmaj7
@@ -79,4 +79,4 @@ Dm7        Cm7                       Bb
 Dm Ebmaj7                           Gm
    Meter under solen, bag ved de bla  bjerge
 Dm7       Bbsus2                                  Dm
-   Der bygger vi pa ny jord, og starter med freden
+   Der bygger vi pa ny jord, og starter med freden  <textline>
