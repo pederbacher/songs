@@ -1,0 +1,83 @@
+# Guld i stund
+
+Start G
+
+[Intro]
+Em7 D Em
+Em7 D Em
+
+Em C  D G
+Em C  D G
+Em C  D G
+Em7      D        Em
+e|-------0--0--0--0--0--0--|-2-----2--0----------------|
+B|-------3--3--3--3--3--3--|-3-----3--0----------------|
+G|-------0--0--0--0--0--0--|-2-----2--0----------------|
+D|-------2--2--2--2--2--2--|-0-----0--2----------0--2--|
+A|-------2--2--2--2--2--2--|----------2------0h2-------|
+E|-0-----0--0--0--0--0--0--|----------0----------------|
+
+Em         C       D        G
+  En morgenstund   har Guldimund
+Em           C            D      G
+  Men vi har yoga, vi har guld i stund
+Em              C       D             G
+  Vi bli'r Guldikrop,   vi bli'r Guldisind
+Em                               G
+  Vi ligger stille og får guld i stund
+C                       G
+   Som kat og som hund
+Em                            G
+  Ligger stille og får guld i stund
+C                     G
+   Så smidig og sund
+
+e|-----------3------------------|
+B|-----------0------------------|
+G|-----------0------------------|
+D|-----------0------------------|
+A|--3--2--0--2------------------|
+E|-----------3------------------|
+
+[Harmonica Solo]
+Em C  D  G
+Em C  D  G
+Em C  D  G
+Em7   D  Em
+
+Em         C           D           G
+  Vi var i Brønshøj,   langt ud' i Husum
+Em       C              D      G
+  I pejsestuen fandt vi guld i stund
+Em          C         D       G
+  Så dybt i sindet,   i drømmeland
+Em                               G
+  Vi ligger stille og får guld i stund
+C                     G
+   Og Jorden er rund
+Em                              G
+  Vi står på ét ben som en figenlund
+C                         G
+   I Brønshøj Fit & Sund
+
+[Harmonica Solo]
+Em C  D  G
+Em C  D  G
+Em C  D  G
+Em                          D      Em
+  Skulderstand, så fisk, og guld i stund
+Em                          D     Em
+  Og Hanna hvisker: "Tag en lille blund(t)"
+Em                       D      Em
+  Hjem til damen, der er guld i stund
+Em                        G             C    G
+  For vi har yoga, vi har guld i stund, ahhhhhh
+
+|- h  Hammer-on -|
+
+## Solo scales
+Key: E minor (relative of G major, built on the Em–C–D–G loop)
+- E natural minor (E F# G A B C D) — safe default, matches the melody
+- E minor pentatonic (E G A B D) — simplest default, works over the whole loop
+- G major pentatonic (G A B D E) — relative major, brighter on the G and C bars
+- Harmonica: G harp, 1st position (as on the record)

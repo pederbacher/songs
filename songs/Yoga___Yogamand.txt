@@ -1,0 +1,106 @@
+# Yogamand
+
+(Syng på C C D ..)
+
+[Verse 1]
+F
+ Yogamand, kig på dig selv,
+             D
+Du er smidig og stærk
+F
+ Yogamand, du var viking,
+             D
+Og du ku' gå bersærk
+
+D  F  C  G    D  F  C  F
+
+[Verse 2]
+D                  F
+ Nu står du som et figentræ,
+C                 G
+ På ét ben med et rystende knæ
+D                  F
+ Mand ved mand, og Jorden er rund,
+   C                F
+Vi står som en figenlund
+D          F
+ Bjerg, så tråd en nål,
+C              G
+ Solhilsen, og solen si'r skål
+D                C
+ Fisk, delfin og mave af stål,
+F              G
+Kat og omvendt hund
+
+[Chorus 1]
+D    Am7  Em7  G
+
+D
+ Yogamand, tag et kig på dig selv
+      Am7    Em7  G
+Du er Yin og Jan
+D
+ Hannas yoga er bedst i
+    Am7    Em7   G
+Det ganske land
+D
+ Åh, træk vejret helt ned
+          Am7 Em7   G
+Du smukke yogamand
+
+D  F  C  G    D  F  C  F
+
+[Verse 3]
+D             F
+ Indre rejse, dybt i sind,
+C            G
+ Luk nu alle drømme ind
+D              F
+ Samfundets problemer er løst,
+   C            F
+Så nu er det godnat
+D        F
+ Hør, nu snorker én,
+C                G
+ Han når dybest, som en sten
+D                C
+ Skulderstand og stærke ben,
+F              G
+Hjemme hos din skat
+
+[Chorus 2]
+D    Am7  Em7  G
+
+D
+ Yogamand, tag et kig på dig selv
+      Am7    Em7  G
+Du er Yin og Jan
+D
+ Hannas yoga er bedst i
+    Am7    Em7   G
+Det ganske land
+D
+ Åh, træk vejret helt ned
+          Am7 Em7   G
+Du smukke yogamand
+
+F/D (5th Fret)   D5 D Dsus4 D D5
+
+[Outro]
+F
+Yogamand, kig på dig selv,
+             D
+Du er smidig og stærk
+F
+Yogamand, læg dit sværd,
+              D
+Du er fri, du er stærk
+
+F  C  G  D
+
+## Solo scales
+Key: D major, with F and C borrowed from D minor
+- D mixolydian (D E F# G A B C) — safe default in the chorus, fits D, Am7, Em7 and G
+- D major pentatonic (D E F# A B) — simplest, country feel; avoid F# over the F chord
+- D minor pentatonic (D F G A C) — bluesier, best for the D–F–C–G riff and verses
+- Banjo or steel guitar: D major pentatonic fills between the chorus lines, as on the record

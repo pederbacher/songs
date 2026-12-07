@@ -12,6 +12,7 @@ exclude regex: Sophs___
 exclude regex: The_xx___
 exclude regex: Viagra_Boys___
 exclude regex: Vico_Valle___
+exclude regex: Yoga___
 
 
 
