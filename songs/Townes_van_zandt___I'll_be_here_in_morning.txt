@@ -41,9 +41,9 @@ mind.
  
 [Chorus]
 G                                   F
-Close Your Eyes I'll Be Here In The Mornin'
+Close Your Eyes I'll Be Here In The Mornin' <textline>
 G                    F             Am      G   G7
-Close your eyes I'll be here for awhile.
+Close your eyes I'll be here for awhile. <textline>
  
  
 [Verse 2]
