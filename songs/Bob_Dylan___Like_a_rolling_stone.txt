@@ -1,168 +1,141 @@
-Start C
+Start G
 
-[Intro]
-C Fmaj7   C Fmaj7   C Fmaj7  
-C Fmaj7  
- 
- 
-[Verse 1]
-C                    Dm
+G Cmaj7   G Cmaj7   G Cmaj7
+G Cmaj7
+
+G                    Am
 Once upon a time you dressed so fine
-Em                    F             G  
-Threw the bums a dime in your prime,   didn't you?
-C                Dm                     Em
+Bm                     C              D
+Threw the bums a dime  in your prime,   didn't you?
+G                   Am                  Bm
  People call, say  "Beware doll, you're bound to fall"
-            F            G  
+            C             D
 You thought they were all   a'kiddin' you
- 
- 
-[Pre-Chorus]
-F             G  
+
+C             D
    You used to   laugh about
-F                    G  
+C                    D
    Everybody that was   hangin' out
-F               Em Dm          C
+C               Bm Am          G
    Now you don't   talk so loud
-F          Em    Dm           C
+C          Bm    Am           G
    Now you don't seem so proud
-     Dm                       F            G  
+     Am                       C            D
 About  having to be scrounging   your next meal
-                 C F  
+                 G  C  D
 How does it feel?
- 
- 
-[Chorus]
-G                   C F  
-   How does it feel?
-G                       C F  
-   To be without a home?
-G                    C     F  
-   Like a complete unknown?
-G                       C F  
-   Like a rolling stone?
- 
- 
-[Verse 2]
-G   C F   G            C              Dm                    Em
-             Aw, you've gone to the finest school all right,  Miss Lonely
-        F                        G  
-But ya' know ya' only used to get   juiced in it
-  C                         Dm                   Em                       F  
-Nobody's ever taught ya' how  to live out on the street And now you're gon
-              G  
-na have to get   used to it
- 
- 
-[Pre-Chorus]
-F                G  
+
+            G    C  D
+How does it feel?
+                G    C  D
+To be without a home?
+                   G    C  D
+Like a complete unknown?
+               G     C  D
+Like a rolling stone?
+
+G C  D
+
+           G                  Am
+Aw, you've gone to the finest school all right,
+     Bm               C                         D
+Miss Lonely But you - know you only used to get   juiced in it
+  G                             Am                         Bm
+Nobody's ever taught ya' how to live out on the street and now you're gonna'
+C           D
+have to get   used to it
+
+
+C                D
    You say you never compromise
-F                                    G  
+C                                    D
    With the mystery tramp but now you   realize
-F            Em         Dm      C
+C            Bm         Am      G
    He is not selling any  alibis
-  F                     Em     Dm         C
+  C                     Bm     Am         G
 As   you stare into the vacuum of his eyes
-    Dm                  F  
+    Am                  C                D
 And say, "Do you want to   make a deal?"
-G  
-                 C F  
+                 G  C  D
 How does it feel?
- 
- 
-[Chorus]
-G                   C F  
-   How does it feel?
-G                   C F  
-   To be on your own
-G                        C F  
-   With no direction home
-G                    C F  
-   A complete unknown
-G                       C F  
-   Like a rolling stone?
- 
- 
-[Verse 3]
-G   C F   G         C              Dm
-             Aw, you never turned around to see the frowns
-Em                        F                       G  
+
+
+            G    C  D
+How does it feel?
+                G    C  D
+To be without a home?
+                   G    C  D
+Like a complete unknown?
+               G     C  D
+Like a rolling stone?
+
+G C  D
+
+        G              Am
+Aw, you never turned around to see the frowns
+Bm                        C                       D
   On the jugglers and the clowns when they all did   tricks for you
-C                        Dm
+G                        Am
 Never understood that it ain't no good
-    Em                  F              G  
+    Bm                  C              D
 You shouldn't let other people get your   kicks for you
- 
- 
-[Pre-Chorus]
-F                                              G  
+
+C                                              D
    You used to ride on a chrome horse with your   diplomat
-F                               G  
+C                               D
    Who carried on his shoulder a   Siamese cat
-F               Em            Dm        C
+C               Bm            Am        G
    Ain't it hard  when you discover that
-F               Em  Dm           C
+C               Bm  Am           G
    He really wasn't where it's at
-  Dm                   F                   G  
+  Am                   C                   D
 After he took from you everything he could steal?
-                 C F  
+                 G  C  D
 How does it feel?
- 
- 
-[Chorus]
-G                   C F  
-   How does it feel?
-G                      C  F  
-   To hang out on your own
-G                        C F  
-   With no direction home
-G                         C F  
-   Like a complete unknown
-G                       C F  
-   Like a rolling stone?
- 
- 
-[Verse 4]
-G   C F   G     C                Dm                  Em
-             Aw, princess on the steeple and all the pretty people
-            F                           G  
+
+
+
+            G    C  D
+How does it feel?
+                G    C  D
+To be without a home?
+                   G    C  D
+Like a complete unknown?
+               G     C  D
+Like a rolling stone?
+
+G C  D
+
+    G                Am                  Bm
+Aw, princess on the steeple and all the pretty people
+            C                           D
 They're all drinkin', thinkin' that they   got it made
-C              Dm
+G              Am
  Exchangin' all  precious gifts
-Em                     F                    G  
+Bm                     C                    D
   But you'd better take   your diamond ring,   ya' better pawn it, babe
- 
- 
-[Pre-Chorus]
-F                G  
+
+
+C                D
    You used to be   so amused
-F                     G  
+C                     D
    At Napoleon in rags   and the language that he used
-F                    Em                   Dm    C
+C                    Bm                   Am    G
    Go to him now, he calls ya', ya' can't refuse
-F                          Em       Dm               C
+C                          Bm       Am               G
 When ya' ain't got nothin',  you got  nothin' to lose
-Dm                                F                    G  
+Am                                C                    D
   You're invisible now, ya' got no   secrets to conceal
+
 How does it feel?
- 
- 
-[Chorus]
-C F   G                       C F  
-         Aw, how does it feel?
-G  
-   To be on your own
-C F   G                        C F  
-         With no direction home
-G                         C F  
-   Like a complete unknown
-G  
-   Like a rolling stone?
- 
- 
-[Outro]
-C F   G   C F   G  
- 
- 
-[Fade Out]
-C F   G   C F   G  
-C F  §
+
+            G    C  D
+How does it feel?
+                G    C  D
+To be without a home?
+                   G    C  D
+Like a complete unknown?
+               G     C  D
+Like a rolling stone?
+
+G C  D
