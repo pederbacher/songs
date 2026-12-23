@@ -1,67 +1,62 @@
-(start på A) (kunne godt sættes ned)
+start på G
 
-D   D     A7      D
+C   C     G7      C
 Juletræet med sin pynt
-G      D      A     D
+F      C      G     C
 venter på, vi får begyndt.
-Hm     F#      Hm       E7
+Am     E       Am       D7
 Aldrig har det vær’t så grønt,
-A      A       Hm       A
+G      G       Am       G
 aldrig har det vær’t så kønt.
-D      G     A      Hm
+C      F     G      Am
 Og fra selve himlen gled
-G        Em    A7      D
+F        Dm    G7      C
 vist den store stjerne ned.
 
-D       D       A7     D
+C       C       G7     C
 Hjerter klippet med en saks
-G      D     A     D
+F      C     G     C
 af den fingernemme slags,
-Hm     F#      Hm      E7
+Am     E       Am      D7
 kræmmerhus med krøllet hank,
-A      A       Hm    A
+G      G       Am    G
 som så let får en skavank,
 
-D      D     A7   D
+C      C     G7   C
 Når de mange fine ting
-G      D      A       D
+F      C      G       C
 hænger roligt rundt omkring,
-Hm     F#   Hm     E7
+Am     E    Am     D7
 og når alle lys er tændt,
-A      A      Hm       A
+G      G      Am       G
 og her lugter brunt og brændt,
-D      G      A     Hm
+C      F      G     Am
 er det som en sommerdag
-G         Em    A7     D
+F         Dm    G7     C
 dér, hvor træet kommer fra.
 
-D    D     A7    D
+C    C     G7    C
 Alle vegne ud og ind
-G       D    A    D
+F       C    G    C
 glimrer edderkoppespind
-Hm      F#   Hm     E7
+Am      E    Am     D7
 mon der ikke bor en spurv
-A     A     Hm    A
+G     G     Am    G
 her i denne lille kurv?
-D      G       A      Hm
+C      F       G      Am
 Kræmmerhus med nødder i
-G      Em      A7   D
+F      Dm      G7   C
 er grangiv’lig kogleri.
 
-D   D     A7   D
+C   C     G7   C
 Juletræet på besøg
-G      D      A     D
+F      C      G     C
 hilser os fra eg og bøg
-Hm    F#      Hm  E7
+Am    E       Am  D7
 med besked derude fra,
-A      A      Hm      A
+G      G      Am      G
 at det lysner dag for dag,
-D     G     A       Hm
+C     F     G       Am
 og at solen fra sit skjul
-G      Em    A7       D
+F      Dm    G7       C
 ønsker os en glæd’lig jul
-
-D      G       A      Hm
-kurve, kugler, fugle, flag,
-G     Em     A7     D
-op og ned og for og bag
