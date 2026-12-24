@@ -1,55 +1,57 @@
 B.S. Ingemann <textline>
 
-C                  F  G   C
+Start F#
+
+D                  G  A   D
 Julen har bragt velsignet bud,
-   F      C        G
+   G      D        A
 Nu glædes gamle og unge.
-     C              F  G   C
+     D              G  A   D
 Hvad englene sang i verden ud,
-   G                  D   G
+   A                  E   A
 Nu alle små børn skal sjunge.
 
-G7         C      Dm  G7   C
+A7         D      Em  A7   D
 Grenen fra livets træ står skønt
-    F       C     Dm G
+    G       D     Em A
 Med lys som fugle på kviste;
-    C             G
+    D             A
 Det barn, som sig glæder fromt og kønt,
-     C      F   C     C G C
+     D      G   D     D A D
 Skal aldrig den glæde miste.
 
-C                 F    G C
+D                 G    A D
 Glæden er jordens gæst i dag
-    F     C           G
+    G     D           A
 Med Himmelkongen, den lille.
-   C                   F   G   C
+   D                   G   A   D
 Du fattige spurv, flyv ned fra tag
-    G            D  G
+    A            E  A
 Med duen til julegilde!
 
-G7          C        Dm  G7 C
+A7          D        Em  A7 D
 Dans, lille barn, på moders skød!
-   F  C   Dm       G
+   G  D   Em       A
 En dejlig dag er oprunden:
-  C                 G
+  D                 A
 I dag blev vor kære frelser fød
-   C   F  C     C G C
+   D   G  D     D A D
 Og Paradisvejen funden.
 
-C                  F    G   C
+D                  G    A   D
 Frelseren selv var barn som vi,
-   F      C        G
+   G      D        A
 I dag han lå i sin vugge.
-     C               F  G  C
+     D               G  A  D
 Den have, Guds engle flyve i,
-    G              D G
+    A              E A
 Vil Jesus for os oplukke.
 
-G7        C     Dm    G7  C
+A7        D     Em    A7  D
 Himmerigs konge blandt os bor,
-    F C Dm        G
+    G D Em        A
 Han juleglæden os bringer;
-    C                G
+    D                A
 Han favner hver barnesjæl på jord
-   C     F  C    C G C
+   D     G  D    D A D
 Og lover os englevinger.
