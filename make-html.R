@@ -38,7 +38,7 @@ if(Sys.getenv("SANGE_NO_SERVER_RESTART") != "1"){
     system("fuser -k 8000/tcp 2>/dev/null; true")
     system("python3 server.py 8000 &")
     Sys.sleep(0.5)  # brief pause so server is ready before Firefox opens
-#        system("firefox http://localhost:8000/index.html &")
+        system("firefox http://localhost:8000/index.html &")
 #    system("firefox http://localhost:8000/Fredag_i_Broenshoej.html &")
 #    system(pst("firefox http://localhost:8000/Gorillaz___On_Melancholy_Hill.html &"))
 #    system(pst("firefox http://localhost:8000/Bob_Dylan___Lay_lady_lay.html &"))
